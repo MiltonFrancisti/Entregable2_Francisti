@@ -1,0 +1,48 @@
+/* style.css - Estilos básicos para el simulador */
+/* Legible, responsive, y con comentarios para la entrega. */
+:root{
+  --bg:#f7f7f9;
+  --card:#ffffff;
+  --accent:#2b7a3a;
+  --accent-2:#f0c419;
+  --muted:#6b6b6b;
+  --radius:12px;
+  --max-width:1000px;
+}
+*{box-sizing:border-box}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0; background:var(--bg); color:#111;
+}
+.container{max-width:var(--max-width);margin:0 auto;padding:20px;}
+.site-header{background:linear-gradient(90deg,var(--accent),#3fa14a);color:white;padding:18px 0;border-radius:0 0 14px 14px;}
+.site-header h1{margin:0;font-size:20px}
+nav{margin-top:8px}
+.nav-btn{background:transparent;border:1px solid rgba(255,255,255,0.25);padding:8px 12px;border-radius:8px;color:white;margin-right:8px;cursor:pointer}
+.nav-btn.active{background:rgba(0,0,0,0.15)}
+.panel{background:var(--card);padding:18px;margin-top:20px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.product-card{padding:12px;border-radius:10px;border:1px solid #eee;display:flex;flex-direction:column;align-items:center}
+.product-card img{width:100%;height:150px;object-fit:contain;border-radius:8px;background:linear-gradient(180deg,#fff,#f6f6f6);padding:6px}
+.product-info{width:100%;text-align:left;margin-top:8px}
+.product-info h3{margin:0;font-size:16px}
+.product-info p{margin:6px 0;color:var(--muted);font-size:14px}
+.product-actions{margin-top:auto;width:100%;display:flex;gap:8px;align-items:center}
+.qty{width:72px;padding:6px;border-radius:8px;border:1px solid #ddd}
+.btn{padding:8px 12px;border-radius:10px;border:1px solid #ccc;background:#fff;cursor:pointer}
+.btn.primary{background:var(--accent);color:white;border-color:transparent}
+.hidden{display:none}
+.cart-items{display:block;margin-bottom:12px}
+.cart-item{display:grid;grid-template-columns:auto 1fr 110px 40px;gap:8px;align-items:center;padding:8px;border-bottom:1px solid #f0f0f0}
+.cart-item img{width:60px;height:60px;object-fit:contain;border-radius:8px}
+.qty-input{width:60px;padding:6px;border-radius:6px;border:1px solid #ddd}
+.totals{margin-top:12px}
+.totals p{margin:6px 0}
+.total{font-weight:700;font-size:18px}
+.cart-actions{display:flex;gap:8px;margin-top:12px}
+.orders{margin-top:18px}
+.order-item{padding:8px;border:1px solid #eee;border-radius:8px;margin-bottom:8px;background:#fafafa}
+@media (max-width:600px){
+  .cart-item{grid-template-columns:1fr 80px 60px;}
+  .product-card img{height:120px}
+}

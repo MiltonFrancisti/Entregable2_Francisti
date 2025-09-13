@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simulador - Carrito de Compras (Entrega 2)</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Mates Milton — Simulador de Carrito</h1>
+      <nav>
+        <button id="btn-view-products" class="nav-btn active">Productos</button>
+        <button id="btn-view-cart" class="nav-btn">Carrito <span id="cart-count">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="products-section" class="panel">
+      <h2>Productos Disponibles</h2>
+      <div id="products-list" class="grid"></div>
+    </section>
+
+    <section id="cart-section" class="panel hidden">
+      <h2>Tu Carrito</h2>
+      <form id="cart-form">
+        <div id="cart-items" class="cart-items"></div>
+
+        <div class="cart-summary">
+          <div>
+            <label for="coupon">Cupón (opcional):</label>
+            <input id="coupon" name="coupon" placeholder="PRIMER10">
+            <small>Usa <strong>PRIMER10</strong> para 10% off (simulado)</small>
+          </div>
+          <div class="totals">
+            <p>Subtotal: <span id="subtotal">0.00</span> $</p>
+            <p>Descuento: <span id="discount">0.00</span> $</p>
+            <p class="total">Total: <span id="total">0.00</span> $</p>
+          </div>
+          <div class="cart-actions">
+            <button type="button" id="btn-clear-cart" class="btn">Vaciar carrito</button>
+            <button type="submit" id="btn-checkout" class="btn primary">Simular compra</button>
+          </div>
+        </div>
+      </form>
+
+      <div id="orders-section" class="orders hidden">
+        <h3>Compras Simuladas (localStorage)</h3>
+        <ul id="orders-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; Mates Milton - Simulador. Proyecto Entregable 2. Guardado en localStorage.</p>
+    </div>
+  </footer>
+
+  
+</body>
+</html>

@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Mate de acero inoxidable",
+    "price": 2500
+  },
+  {
+    "id": 2,
+    "name": "Bombilla cl\u00e1sica",
+    "price": 750
+  },
+  {
+    "id": 3,
+    "name": "Set ceremonial - mate + bombilla",
+    "price": 3200
+  },
+  {
+    "id": 4,
+    "name": "Yerbera met\u00e1lica 500g",
+    "price": 1200
+  },
+  {
+    "id": 5,
+    "name": "Termo inoxidable 1L",
+    "price": 4200
+  }
+]
